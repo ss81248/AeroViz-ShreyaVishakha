@@ -9,8 +9,8 @@ https://drive.google.com/drive/folders/15zrK8qrebWxApRsgJprRnDs8bXyWLADI?usp=sha
 
 ### Required Datasets
 
-1. Airline_Delay_Cause (1).csv – Primary dataset containing U.S. airline delay statistics and delay causes from 2022–2024.
-2. flight_data_2024 (2).csv – Secondary dataset containing flight origin–destination information used for airport connectivity analysis.
+1. Airline_Delay_Cause .csv – Primary dataset containing U.S. airline delay statistics and delay causes from 2022–2024.
+2. flight_data_2024 .csv – Secondary dataset containing flight origin–destination information used for airport connectivity analysis.
 
 ### Setup Instructions
 
