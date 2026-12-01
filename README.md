@@ -14,9 +14,19 @@ https://drive.google.com/drive/folders/15zrK8qrebWxApRsgJprRnDs8bXyWLADI?usp=sha
 
 ### Setup Instructions
 
-1. Download both CSV files from the Google Drive folder.
-2. Place both files inside the `data` folder in the AeroViz project directory.
-3. Make sure the filenames match those referenced in the R application.
-4. Open the project in RStudio.
-5. Install the required R packages if they are not already installed.
-6. Run `app.R` to launch the AeroViz dashboard.
+Download both datasets.
+Place them inside a folder named data.
+Make sure the filenames match those expected by the R application.
+Open the project in RStudio.
+Install the required R packages.
+Run the Shiny application.
+
+### Dashboard Features
+
+Exploration Studio
+Airport Comparison
+Connectivity Lab
+Research Notes
+
+### Tools and Technologies
+R, RStudio, Shiny, Plotly, ggplot2, Leaflet, dplyr, and DT.
